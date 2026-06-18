@@ -38,11 +38,17 @@ It took me 3 hours to figure out and get the outcome we wanted.
 🔗 https://hassan-joraid.itch.io/makehimlaugh
 
 ⚙️ Core Skills
+
 Unity (C#)
+
 Gameplay Systems Design
+
 State Machines
+
 UI Systems
-Basic AI Logic
+
+AI Logic
+
 Rapid Prototyping & Game Jams
 
 🧠 What I Focus On
